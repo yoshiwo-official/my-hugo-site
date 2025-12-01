@@ -1,0 +1,14 @@
+baseURL = "/"
+languageCode = "ja"
+title = "雑記ブログ"
+theme = "PaperMod"
+
+[pagination]
+  pagerSize = 10
+
+[params]
+  defaultTheme = "auto"
+  ShowReadingTime = true
+  ShowBreadCrumbs = true
+  ShowShareButtons = true
+  ShowPostNavLinks = true
